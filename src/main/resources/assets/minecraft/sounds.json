@@ -1,0 +1,129 @@
+{
+  "ambient.cave.cave": {
+    "category": "ambient",
+    "sounds": [
+      "ambient/cave/cave14",
+      "ambient/cave/cave15",
+      "ambient/cave/cave16",
+      "ambient/cave/cave17",
+      "ambient/cave/cave18",
+      "ambient/cave/cave19",
+      "ambient/cave/cave20",
+      "ambient/cave/cave21",
+      "ambient/cave/cave22",
+      "ambient/cave/cave23"
+    ]
+  },
+  "ambient.weather.rain": {
+    "category": "weather",
+    "replace": true,
+    "sounds": [
+      "ambient/weather/rain1",
+      "ambient/weather/rain2",
+      "ambient/weather/rain3",
+      "ambient/weather/rain4",
+      "ambient/weather/rain5",
+      "ambient/weather/rain6",
+      "ambient/weather/rain7",
+      "ambient/weather/rain8"
+    ]
+  },
+  "mob.witch.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "mob/witch/hurt1",
+      "mob/witch/hurt2",
+      "mob/witch/hurt3"
+    ]
+  },
+  "mob.witch.idle": {
+    "category": "hostile",
+    "sounds": [
+      "mob/witch/ambient1",
+      "mob/witch/ambient2",
+      "mob/witch/ambient3",
+      "mob/witch/ambient4",
+      "mob/witch/ambient5",
+      {
+        "name": "mob/witch/ambient5",
+        "pitch": 0.9
+      }
+    ]
+  },
+  "mob.witch.death": {
+    "category": "hostile",
+    "sounds": [
+      "mob/witch/death1",
+      "mob/witch/death2",
+      "mob/witch/death3"
+    ]
+  },
+  "random.chestclosed": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      "block/chest/close1",
+      "block/chest/close2",
+      "block/chest/close3"
+    ]
+  },
+  "random.chestopen": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      "block/chest/open"
+    ]
+  },
+  "random.door_close": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "block/wooden_door/close1",
+        "volume": 0.9
+      },
+      {
+        "name": "block/wooden_door/close2",
+        "volume": 0.9
+      },
+      {
+        "name": "block/wooden_door/close3",
+        "volume": 0.9
+      }
+    ]
+  },
+  "random.door_open": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "block/wooden_door/open1",
+        "volume": 0.9
+      },
+      {
+        "name": "block/wooden_door/open2",
+        "volume": 0.9
+      }
+    ]
+  },
+  "tile.piston.in": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "tile/piston/in"
+      }
+    ]
+  },
+  "tile.piston.out": {
+    "category": "block",
+    "replace": true,
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "tile/piston/out"
+      }
+    ]
+  }
+}
