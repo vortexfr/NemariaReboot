@@ -1,0 +1,17 @@
+package fr.shardaria.nemaria.client.gui.inventory;
+
+import fr.shardaria.nemaria.inventory.ContainerAnvil;
+import net.minecraft.client.gui.GuiRepair;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.world.World;
+
+public class GuiAnvil extends GuiRepair {
+
+	public GuiAnvil(EntityPlayer player, World world, int x, int y, int z) {
+		super(player.inventory, world, x, y, z);
+
+		ContainerAnvil container = new ContainerAnvil(player, world, x, y, z);
+		field_147092_v = container; // anvil
+		inventorySlots = container;
+	}
+}

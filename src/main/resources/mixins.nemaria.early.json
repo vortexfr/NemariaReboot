@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.5-GTNH",
+  "package": "fr.shardaria.nemaria.mixins",
+  "refmap": "mixins.nemaria.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "overwrites": {
+    "conformVisibility": true
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}

@@ -1,0 +1,56 @@
+package fr.shardaria.nemaria.blocks;
+
+import fr.shardaria.nemaria.Nemaria;
+import fr.shardaria.nemaria.client.sound.ModSounds;
+import fr.shardaria.nemaria.configuration.configs.ConfigFunctions;
+import fr.shardaria.nemaria.core.utils.Utils;
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockButtonWood;
+import net.minecraft.util.IIcon;
+import net.minecraft.world.IBlockAccess;
+import net.minecraftforge.common.util.ForgeDirection;
+
+public class BlockWoodButton extends BlockButtonWood {
+
+	public final int meta;
+	public final Block baseBlock;
+	private final boolean flammable;
+
+	public BlockWoodButton(String type, Block block, int meta, boolean flammable) {
+		this.meta = meta;
+		baseBlock = block;
+		this.flammable = flammable;
+		setBlockName(Utils.getUnlocalisedName(type + "_button"));
+		setHardness(0.5F);
+		setCreativeTab(Nemaria.creativeTabBlocks);
+		if (type.equals("crimson") || type.equals("warped")) {
+			Utils.setBlockSound(this, ModSounds.soundNetherWood);
+		} else if (type.equals("cherry")) {
+			Utils.setBlockSound(this, ModSounds.soundCherryWood);
+		} else if (type.equals("bamboo")) {
+			Utils.setBlockSound(this, ModSounds.soundBambooWood);
+		} else {
+			setStepSound(Block.soundTypeWood);
+		}
+	}
+
+	@Override
+	public IIcon getIcon(int side, int meta) {
+		return baseBlock.getIcon(side, this.meta);
+	}
+
+	@Override
+	public boolean isFlammable(IBlockAccess aWorld, int aX, int aY, int aZ, ForgeDirection aSide) {
+		return ConfigFunctions.enableExtraBurnableBlocks && flammable;
+	}
+
+	@Override
+	public int getFlammability(IBlockAccess aWorld, int aX, int aY, int aZ, ForgeDirection aSide) {
+		return isFlammable(aWorld, aX, aY, aZ, aSide) ? 20 : 0;
+	}
+
+	@Override
+	public int getFireSpreadSpeed(IBlockAccess aWorld, int aX, int aY, int aZ, ForgeDirection aSide) {
+		return isFlammable(aWorld, aX, aY, aZ, aSide) ? 5 : 0;
+	}
+}

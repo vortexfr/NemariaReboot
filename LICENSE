@@ -1,16 +1,36 @@
-MIT License
+All Rights Reserved — Source-Available (Read-Only)
 
-Copyright (c) 2021 Johann Bernhardt
+Copyright (c) 2026 Shardaria / Vartax (Nemaria)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository and its source code, assets, and compiled artifacts are made
+publicly visible solely for reading and inspection ("lecture seule").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+NO PERMISSION IS GRANTED TO REUSE THIS CODE:
+1. You may view and read the source code in this repository solely for
+   personal inspection.
+2. You may NOT copy, reproduce, modify, adapt, translate, merge, publish,
+   distribute, redistribute, sublicense, sell, or otherwise reuse any part
+   of this code, its assets, or its compiled files, in whole or in part, in
+   any project (public or private, commercial or non-commercial), without
+   explicit prior written permission from the copyright holder(s).
+
+---
+
+Tous droits réservés — Code visible en lecture seule uniquement
+
+Copyright (c) 2026 Shardaria / Vartax (Nemaria)
+
+Ce dépôt ainsi que son code source, ses ressources et ses fichiers compilés
+sont mis à disposition uniquement à des fins de lecture et de consultation.
+
+AUCUNE RÉUTILISATION N'EST AUTORISÉE :
+1. Vous êtes uniquement autorisé à consulter et lire le code source présent
+   dans ce dépôt.
+2. Toute copie, reproduction, modification, adaptation, fusion, publication,
+   distribution, redistribution, sous-licence, vente ou réutilisation — même
+   partielle — de ce code, de ses ressources ou de ses binaires dans un
+   autre projet (public ou privé, commercial ou non) est strictement interdite
+   sans l'accord écrit préalable des auteurs de Nemaria.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

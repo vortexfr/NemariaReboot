@@ -1,2 +1,226 @@
 # Fichier de langue français Nemaria
 itemGroup.nemaria=Nemaria
+
+# Blocs 1.8
+tile.nemaria.modern_stone.granite.name=Granite
+tile.nemaria.modern_stone.polished_granite.name=Granite poli
+tile.nemaria.modern_stone.diorite.name=Diorite
+tile.nemaria.modern_stone.polished_diorite.name=Diorite polie
+tile.nemaria.modern_stone.andesite.name=Andésite
+tile.nemaria.modern_stone.polished_andesite.name=Andésite polie
+
+tile.nemaria.prismarine.rough.name=Prismarine
+tile.nemaria.prismarine.bricks.name=Prismarine taillée
+tile.nemaria.prismarine.dark.name=Prismarine sombre
+tile.nemaria.sea_lantern.name=Lanterne aquatique
+tile.nemaria.slime_block.name=Bloc de Slime
+tile.nemaria.coarse_dirt.name=Terre stérile
+tile.nemaria.wet_sponge.name=Éponge mouillée
+tile.nemaria.iron_trapdoor.name=Trappe en fer
+
+tile.nemaria.red_sandstone.normal.name=Grès rouge
+tile.nemaria.red_sandstone.chiseled.name=Grès rouge sculpté
+tile.nemaria.red_sandstone.smooth.name=Grès rouge lisse
+tile.nemaria.red_sandstone_slab.name=Dalle en grès rouge
+tile.nemaria.red_sandstone_stairs.name=Escaliers en grès rouge
+
+tile.nemaria.spruce_fence.name=Barrière en sapin
+tile.nemaria.birch_fence.name=Barrière en bouleau
+tile.nemaria.jungle_fence.name=Barrière en acajou
+tile.nemaria.acacia_fence.name=Barrière en acacia
+tile.nemaria.dark_oak_fence.name=Barrière en chêne noir
+
+tile.nemaria.spruce_fence_gate.name=Portillon en sapin
+tile.nemaria.birch_fence_gate.name=Portillon en bouleau
+tile.nemaria.jungle_fence_gate.name=Portillon en acajou
+tile.nemaria.acacia_fence_gate.name=Portillon en acacia
+tile.nemaria.dark_oak_fence_gate.name=Portillon en chêne noir
+
+# Items 1.8
+item.nemaria.prismarine_shard.name=Éclat de prismarine
+item.nemaria.prismarine_crystals.name=Cristaux de prismarine
+item.nemaria.mutton.name=Mouton cru
+item.nemaria.cooked_mutton.name=Mouton cuit
+item.nemaria.rabbit.name=Lapin cru
+item.nemaria.cooked_rabbit.name=Lapin cuit
+item.nemaria.rabbit_stew.name=Ragoût de lapin
+item.nemaria.rabbit_foot.name=Patte de lapin
+item.nemaria.rabbit_hide.name=Peau de lapin
+item.nemaria.armor_stand.name=Porte-armure
+
+item.nemaria.spruce_door.name=Porte en sapin
+item.nemaria.birch_door.name=Porte en bouleau
+item.nemaria.jungle_door.name=Porte en acajou
+item.nemaria.acacia_door.name=Porte en acacia
+item.nemaria.dark_oak_door.name=Porte en chêne noir
+
+# Bannières 1.8
+item.nemaria.banner.black.name=Bannière noire
+item.nemaria.banner.red.name=Bannière rouge
+item.nemaria.banner.green.name=Bannière verte
+item.nemaria.banner.brown.name=Bannière marron
+item.nemaria.banner.blue.name=Bannière bleue
+item.nemaria.banner.purple.name=Bannière violette
+item.nemaria.banner.cyan.name=Bannière cyan
+item.nemaria.banner.silver.name=Bannière gris clair
+item.nemaria.banner.gray.name=Bannière grise
+item.nemaria.banner.pink.name=Bannière rose
+item.nemaria.banner.lime.name=Bannière vert clair
+item.nemaria.banner.yellow.name=Bannière jaune
+item.nemaria.banner.lightBlue.name=Bannière bleu clair
+item.nemaria.banner.magenta.name=Bannière magenta
+item.nemaria.banner.orange.name=Bannière orange
+item.nemaria.banner.white.name=Bannière blanche
+
+item.nemaria.banner.square_bottom_left.name=Canton inférieur dextre
+item.nemaria.banner.square_bottom_right.name=Canton inférieur senestre
+item.nemaria.banner.square_top_left.name=Canton supérieur dextre
+item.nemaria.banner.square_top_right.name=Canton supérieur senestre
+item.nemaria.banner.stripe_bottom.name=Champagne
+item.nemaria.banner.stripe_top.name=Chef
+item.nemaria.banner.stripe_left.name=Pal dextre
+item.nemaria.banner.stripe_right.name=Pal senestre
+item.nemaria.banner.stripe_center.name=Pal
+item.nemaria.banner.stripe_middle.name=Fasce
+item.nemaria.banner.stripe_downright.name=Bande
+item.nemaria.banner.stripe_downleft.name=Barre
+item.nemaria.banner.small_stripes.name=Vergetté
+item.nemaria.banner.cross.name=Sautoir
+item.nemaria.banner.straight_cross.name=Croix
+item.nemaria.banner.triangle_bottom.name=Pointe
+item.nemaria.banner.triangles_top.name=Pointe renversée
+item.nemaria.banner.triangles_bottom.name=Émanché en champagne
+item.nemaria.banner.diagonal_left.name=Tranché à senestre
+item.nemaria.banner.diagonal_up_right.name=Taillé renversé
+item.nemaria.banner.diagonal_up_left.name=Tranché renversé
+item.nemaria.banner.diagonal_right.name=Taillé
+item.nemaria.banner.circle.name=Tourteau
+item.nemaria.banner.rhombus.name=Losange
+item.nemaria.banner.half_vertical.name=Parti
+item.nemaria.banner.half_horizontal.name=Coupé
+item.nemaria.banner.half_vertical_right.name=Parti renversé
+item.nemaria.banner.half_horizontal_bottom.name=Coupé renversé
+item.nemaria.banner.border.name=Bordure
+item.nemaria.banner.curly_border.name=Bordure endentée
+item.nemaria.banner.creeper.name=Face de Creeper
+item.nemaria.banner.gradient.name=Dégradé
+item.nemaria.banner.gradient_up.name=Dégradé en champagne
+item.nemaria.banner.bricks.name=Maçonné
+item.nemaria.banner.skull.name=Crâne
+item.nemaria.banner.flower.name=Fleur
+item.nemaria.banner.mojang.name=Symbole
+
+# Entités 1.8
+entity.nemaria.Rabbit.name=Lapin
+entity.nemaria.Endermite.name=Endermite
+entity.nemaria.Guardian.name=Gardien
+entity.nemaria.ArmorStand.name=Porte-armure
+
+# Enchantement & Spectateur 1.8
+container.enchant.lapis.one=1 Lapis-lazuli
+container.enchant.lapis.many=%d Lapis-lazulis
+container.enchant.level.one=1 niveau d'expérience
+container.enchant.level.many=%d niveaux d'expérience
+container.enchant.level.requirement=Niveau requis : %d
+gameMode.spectator=Mode Spectateur
+
+# Blocs 1.9
+tile.nemaria.purpur.block.name=Bloc de purpur
+tile.nemaria.purpur.pillar.name=Pilier de purpur
+tile.nemaria.purpur.end_bricks.name=Pierre taillée de l'End
+tile.nemaria.purpur_slab.name=Dalle de purpur
+tile.nemaria.purpur_stairs.name=Escaliers en purpur
+tile.nemaria.end_rod.name=Barre de l'End
+tile.nemaria.chorus_plant.name=Plante de chorus
+tile.nemaria.chorus_flower.name=Fleur de chorus
+tile.nemaria.grass_path.name=Chemin d'herbe
+tile.nemaria.beetroots.name=Betteraves
+tile.nemaria.dragon_head.name=Tête de dragon
+tile.nemaria.end_gateway.name=Passerelle de l'End
+
+# Items 1.9
+item.nemaria.chorus_fruit.name=Fruit de chorus
+item.nemaria.popped_chorus_fruit.name=Fruit de chorus éclaté
+item.nemaria.beetroot.name=Betterave
+item.nemaria.beetroot_seeds.name=Graines de betterave
+item.nemaria.beetroot_soup.name=Soupe de betterave
+item.nemaria.dragon_breath.name=Souffle de dragon
+item.nemaria.shulker_shell.name=Carapace de Shulker
+item.nemaria.end_crystal.name=Cristal de l'End
+item.nemaria.elytra.name=Élytres
+item.nemaria.lingering_potion.name=Potion persistante
+item.nemaria.spectral_arrow.name=Flèche spectrale
+item.nemaria.tipped_arrow.name=Flèche à effet
+
+# Entités, Potions & Interface 1.9
+entity.nemaria.Shulker.name=Shulker
+potion.nemaria.glowing=Surbrillance
+potion.nemaria.levitation=Lévitation
+gui.nemaria.blaze_fuel=Blaze : %d/20
+msg.nemaria.brewing_refueled=Alambic rechargé avec de la poudre de Blaze (20/20).
+
+# Onglets Créatifs Modernes
+itemGroup.coloredBlocks=Blocs colorés
+itemGroup.natural=Blocs naturels
+itemGroup.functional=Blocs fonctionnels
+itemGroup.tools=Outils et utilitaires
+itemGroup.ingredients=Ingrédients
+itemGroup.spawnEggs=Œufs d'apparition
+
+# Mise à jour Océan
+tile.nemaria.kelp.name=Algue
+tile.nemaria.dried_kelp_block.name=Bloc d'algues séchées
+tile.nemaria.seagrass.name=Herbe marine
+tile.nemaria.sea_pickle.name=Cornichon de mer
+tile.nemaria.coral_block.tube.name=Bloc de corail tubulaire
+tile.nemaria.coral_block.brain.name=Bloc de corail cerveau
+tile.nemaria.coral_block.bubble.name=Bloc de corail bulle
+tile.nemaria.coral_block.fire.name=Bloc de corail de feu
+tile.nemaria.coral_block.horn.name=Bloc de corail corné
+tile.nemaria.coral_block.dead_tube.name=Bloc de corail tubulaire mort
+tile.nemaria.coral_block.dead_brain.name=Bloc de corail cerveau mort
+tile.nemaria.coral_block.dead_bubble.name=Bloc de corail bulle mort
+tile.nemaria.coral_block.dead_fire.name=Bloc de corail de feu mort
+tile.nemaria.coral_block.dead_horn.name=Bloc de corail corné mort
+tile.nemaria.coral.tube.name=Corail tubulaire
+tile.nemaria.coral.brain.name=Corail cerveau
+tile.nemaria.coral.bubble.name=Corail bulle
+tile.nemaria.coral.fire.name=Corail de feu
+tile.nemaria.coral.horn.name=Corail corné
+tile.nemaria.coral.dead_tube.name=Corail tubulaire mort
+tile.nemaria.coral.dead_brain.name=Corail cerveau mort
+tile.nemaria.coral.dead_bubble.name=Corail bulle mort
+tile.nemaria.coral.dead_fire.name=Corail de feu mort
+tile.nemaria.coral.dead_horn.name=Corail corné mort
+tile.nemaria.coral_fan.tube.name=Gorgone tubulaire
+tile.nemaria.coral_fan.brain.name=Gorgone cerveau
+tile.nemaria.coral_fan.bubble.name=Gorgone bulle
+tile.nemaria.coral_fan.fire.name=Gorgone de feu
+tile.nemaria.coral_fan.horn.name=Gorgone cornée
+tile.nemaria.coral_fan.dead_tube.name=Gorgone tubulaire morte
+tile.nemaria.coral_fan.dead_brain.name=Gorgone cerveau morte
+tile.nemaria.coral_fan.dead_bubble.name=Gorgone bulle morte
+tile.nemaria.coral_fan.dead_fire.name=Gorgone de feu morte
+tile.nemaria.coral_fan.dead_horn.name=Gorgone cornée morte
+item.nemaria.kelp.name=Algue
+item.nemaria.dried_kelp.name=Algue séchée
+item.nemaria.seagrass.name=Herbe marine
+item.nemaria.cod.name=Morue crue
+item.nemaria.cooked_cod.name=Morue cuite
+item.nemaria.salmon.name=Saumon cru
+item.nemaria.cooked_salmon.name=Saumon cuit
+item.nemaria.pufferfish.name=Poisson-globe
+item.nemaria.tropical_fish.name=Poisson tropical
+item.nemaria.cod_bucket.name=Seau de morue
+item.nemaria.salmon_bucket.name=Seau de saumon
+item.nemaria.pufferfish_bucket.name=Seau de poisson-globe
+item.nemaria.tropical_fish_bucket.name=Seau de poisson tropical
+entity.nemaria.cod.name=Morue
+entity.nemaria.salmon.name=Saumon
+entity.nemaria.pufferfish.name=Poisson-globe
+entity.nemaria.tropical_fish.name=Poisson tropical
+tile.nemaria.bell.name=Cloche
+tile.nemaria.campfire.name=Feu de camp
+tile.nemaria.soul_campfire.name=Feu de camp des âmes
+tile.nemaria.grindstone.name=Meule
+tile.nemaria.lectern.name=Pupitre

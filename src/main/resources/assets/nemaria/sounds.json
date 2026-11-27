@@ -1,0 +1,343 @@
+{
+  "block.brewing_stand.brew": {
+    "category": "block",
+    "sounds": [
+      "block/brewing_stand/brew1",
+      "block/brewing_stand/brew2"
+    ]
+  },
+  "block.chorus_flower.death": {
+    "category": "block",
+    "sounds": [
+      "block/chorus_flower/death1",
+      "block/chorus_flower/death2",
+      "block/chorus_flower/death3"
+    ]
+  },
+  "block.chorus_flower.grow": {
+    "category": "block",
+    "sounds": [
+      "block/chorus_flower/grow1",
+      "block/chorus_flower/grow2",
+      "block/chorus_flower/grow3",
+      "block/chorus_flower/grow4"
+    ]
+  },
+  "block.enchantment_table.use": {
+    "category": "block",
+    "sounds": [
+      "block/enchantment_table/enchant1",
+      "block/enchantment_table/enchant2",
+      "block/enchantment_table/enchant3"
+    ]
+  },
+  "block.iron_trapdoor.close": {
+    "category": "block",
+    "sounds": [
+      "block/iron_trapdoor/close1",
+      "block/iron_trapdoor/close2",
+      "block/iron_trapdoor/close3",
+      "block/iron_trapdoor/close4"
+    ]
+  },
+  "block.iron_trapdoor.open": {
+    "category": "block",
+    "sounds": [
+      "block/iron_trapdoor/open1",
+      "block/iron_trapdoor/open2",
+      "block/iron_trapdoor/open3",
+      "block/iron_trapdoor/open4"
+    ]
+  },
+  "block.wet_sponge.break": {
+    "category": "block",
+    "sounds": [
+      "block/sponge/wet_sponge/break1",
+      "block/sponge/wet_sponge/break2",
+      "block/sponge/wet_sponge/break3",
+      "block/sponge/wet_sponge/break4"
+    ]
+  },
+  "block.wet_sponge.step": {
+    "category": "block",
+    "sounds": [
+      "block/sponge/wet_sponge/step1",
+      "block/sponge/wet_sponge/step2",
+      "block/sponge/wet_sponge/step3",
+      "block/sponge/wet_sponge/step4"
+    ]
+  },
+  "entity.armorstand.break": {
+    "category": "neutral",
+    "sounds": [
+      "entity/armorstand/break1",
+      "entity/armorstand/break2",
+      "entity/armorstand/break3",
+      "entity/armorstand/break4"
+    ]
+  },
+  "entity.armorstand.hit": {
+    "category": "neutral",
+    "sounds": [
+      "entity/armorstand/hit1",
+      "entity/armorstand/hit2",
+      "entity/armorstand/hit3",
+      "entity/armorstand/hit4"
+    ]
+  },
+  "entity.guardian.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/guardian_idle1",
+      "mob/guardian/guardian_idle2",
+      "mob/guardian/guardian_idle3",
+      "mob/guardian/guardian_idle4"
+    ]
+  },
+  "entity.guardian.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/guardian_hit1",
+      "mob/guardian/guardian_hit2",
+      "mob/guardian/guardian_hit3",
+      "mob/guardian/guardian_hit4"
+    ]
+  },
+  "entity.guardian.death": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/guardian_death"
+    ]
+  },
+  "entity.guardian.flop": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/flop1",
+      "mob/guardian/flop2",
+      "mob/guardian/flop3",
+      "mob/guardian/flop4"
+    ]
+  },
+  "entity.guardian.ambient_land": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/land_idle1",
+      "mob/guardian/land_idle2",
+      "mob/guardian/land_idle3",
+      "mob/guardian/land_idle4"
+    ]
+  },
+  "entity.guardian.hurt_land": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/land_hit1",
+      "mob/guardian/land_hit2",
+      "mob/guardian/land_hit3",
+      "mob/guardian/land_hit4"
+    ]
+  },
+  "entity.guardian.death_land": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/land_death"
+    ]
+  },
+  "entity.elder_guardian.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/elder_idle1",
+      "mob/guardian/elder_idle2",
+      "mob/guardian/elder_idle3",
+      "mob/guardian/elder_idle4"
+    ]
+  },
+  "entity.elder_guardian.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/elder_hit1",
+      "mob/guardian/elder_hit2",
+      "mob/guardian/elder_hit3",
+      "mob/guardian/elder_hit4"
+    ]
+  },
+  "entity.elder_guardian.death": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/elder_death"
+    ]
+  },
+  "entity.elder_guardian.curse": {
+    "category": "hostile",
+    "sounds": [
+      "mob/guardian/curse"
+    ]
+  },
+  "entity.rabbit.ambient": {
+    "category": "neutral",
+    "sounds": [
+      "mob/rabbit/idle1",
+      "mob/rabbit/idle2",
+      "mob/rabbit/idle3",
+      "mob/rabbit/idle4"
+    ]
+  },
+  "entity.rabbit.hurt": {
+    "category": "neutral",
+    "sounds": [
+      "mob/rabbit/hurt1",
+      "mob/rabbit/hurt2",
+      "mob/rabbit/hurt3",
+      "mob/rabbit/hurt4"
+    ]
+  },
+  "entity.rabbit.death": {
+    "category": "neutral",
+    "sounds": [
+      "mob/rabbit/hurt1",
+      "mob/rabbit/hurt2"
+    ]
+  },
+  "entity.rabbit.jump": {
+    "category": "neutral",
+    "sounds": [
+      "mob/rabbit/hop1",
+      "mob/rabbit/hop2",
+      "mob/rabbit/hop3",
+      "mob/rabbit/hop4"
+    ]
+  },
+  "entity.player.attack.sweep": {
+    "category": "player",
+    "sounds": [
+      "entity/player/attack/sweep1",
+      "entity/player/attack/sweep2",
+      "entity/player/attack/sweep3",
+      "entity/player/attack/sweep4",
+      "entity/player/attack/sweep5",
+      "entity/player/attack/sweep6",
+      "entity/player/attack/sweep7"
+    ]
+  },
+  "entity.shulker.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/ambient1",
+      "entity/shulker/ambient2",
+      "entity/shulker/ambient3",
+      "entity/shulker/ambient4",
+      "entity/shulker/ambient5",
+      "entity/shulker/ambient6",
+      "entity/shulker/ambient7"
+    ]
+  },
+  "entity.shulker.open": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/open1",
+      "entity/shulker/open2",
+      "entity/shulker/open3",
+      "entity/shulker/open4",
+      "entity/shulker/open5"
+    ]
+  },
+  "entity.shulker.close": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/close1",
+      "entity/shulker/close2",
+      "entity/shulker/close3",
+      "entity/shulker/close4",
+      "entity/shulker/close5"
+    ]
+  },
+  "entity.shulker.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/hurt1",
+      "entity/shulker/hurt2",
+      "entity/shulker/hurt3",
+      "entity/shulker/hurt4"
+    ]
+  },
+  "entity.shulker.hurt_closed": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/hurt_closed1",
+      "entity/shulker/hurt_closed2",
+      "entity/shulker/hurt_closed3",
+      "entity/shulker/hurt_closed4",
+      "entity/shulker/hurt_closed5"
+    ]
+  },
+  "entity.shulker.death": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/death1",
+      "entity/shulker/death2",
+      "entity/shulker/death3",
+      "entity/shulker/death4"
+    ]
+  },
+  "entity.shulker.shoot": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker/shoot1",
+      "entity/shulker/shoot2",
+      "entity/shulker/shoot3",
+      "entity/shulker/shoot4"
+    ]
+  },
+  "entity.shulker.teleport": {
+    "category": "hostile",
+    "sounds": [
+      "mob/endermen/portal",
+      "mob/endermen/portal2"
+    ]
+  },
+  "entity.shulker_bullet.hit": {
+    "category": "hostile",
+    "sounds": [
+      "entity/shulker_bullet/hit1",
+      "entity/shulker_bullet/hit2",
+      "entity/shulker_bullet/hit3",
+      "entity/shulker_bullet/hit4"
+    ]
+  },
+  "item.bottle.fill_dragonbreath": {
+    "category": "player",
+    "sounds": [
+      "item/bottle/fill_dragonbreath1",
+      "item/bottle/fill_dragonbreath2"
+    ]
+  },
+  "item.chorus_fruit.teleport": {
+    "category": "player",
+    "sounds": [
+      "mob/endermen/portal",
+      "mob/endermen/portal2"
+    ]
+  },
+  "item.elytra.flying": {
+    "category": "player",
+    "sounds": [
+      "item/elytra/elytra_loop"
+    ]
+  },
+  "item.shovel.flatten": {
+    "category": "player",
+    "sounds": [
+      "item/shovel/flatten1",
+      "item/shovel/flatten2",
+      "item/shovel/flatten3",
+      "item/shovel/flatten4"
+    ]
+  },
+  "block.cave_vines.shear": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "minecraft:mob/sheep/shear"
+      }
+    ]
+  }
+}
