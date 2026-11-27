@@ -359,12 +359,17 @@ public class NemariaEarlyMixins implements IFMLLoadingPlugin, IEarlyMixinLoader 
 		allMixins.add("hogutils.geninfo.MixinChunkProviderServer");
 		allMixins.add("hogutils.baseblock.MixinBlockLeaves");
 		allMixins.add("hogutils.baseblock.MixinBlockFlowerPot");
+		allMixins.add("early.command.MixinPlayerSelector");
+		allMixins.add("early.items.MixinItemEnderPearl");
 		if (side == MixinEnvironment.Side.CLIENT) {
 			allMixins.add("hogutils.event.MixinEntityPlayerSP");
 			allMixins.add("hogutils.baseblock.MixinRenderBlocks");
-			// Nemaria Modern Creative Tabs & Inventory state fix
-			allMixins.add("client.MixinCreativeTabs");
-			allMixins.add("client.MixinGuiContainerCreative");
+			allMixins.add("early.client.MixinMinecraftTitle");
+			allMixins.add("early.client.MixinGuiChat");
+			allMixins.add("early.client.MixinGuiMainMenuModern");
+			allMixins.add("early.client.MixinMusicTicker");
+			allMixins.add("early.client.MixinGuiOptionsModern");
+			allMixins.add("early.client.MixinGuiControlsModern");
 		}
 
 		return allMixins;

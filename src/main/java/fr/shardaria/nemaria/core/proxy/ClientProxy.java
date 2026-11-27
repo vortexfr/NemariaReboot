@@ -148,6 +148,8 @@ public class ClientProxy extends CommonProxy {
 		MinecraftForge.EVENT_BUS.register(new GlowingEffectRenderer());
 		MinecraftForge.EVENT_BUS.register(new RenderWorldBorder());
 		MinecraftForge.EVENT_BUS.register(ArmorSoundEventHandler.INSTANCE);
+		FMLCommonHandler.instance().bus().register(fr.shardaria.nemaria.client.gui.TitleOverlayHandler.INSTANCE);
+		MinecraftForge.EVENT_BUS.register(fr.shardaria.nemaria.client.gui.TitleOverlayHandler.INSTANCE);
 		if (ConfigMixins.enableSpectatorMode) {
 			MinecraftForge.EVENT_BUS.register(SpectatorEventHandlerClient.INSTANCE);
 		}

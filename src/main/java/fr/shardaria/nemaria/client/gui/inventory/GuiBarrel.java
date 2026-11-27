@@ -15,7 +15,7 @@ import java.util.Arrays;
 public class GuiBarrel extends GuiContainer {
 
 	private static final ResourceLocation[] backgrounds = Arrays.stream(BarrelType.VALUES)
-			.map(t -> t.getGuiTextureName() == null ? new ResourceLocation("textures/gui/container/barrel.png") :
+			.map(t -> t.getGuiTextureName() == null ? new ResourceLocation("nemaria:textures/gui/container/barrel.png") :
 					new ResourceLocation(String.format("nemaria:textures/gui/container/ironbarrels/%s.png", t.getGuiTextureName())))
 			.toArray(ResourceLocation[]::new);
 	private final IInventory upperChestInventory;

@@ -6,7 +6,9 @@ import fr.shardaria.nemaria.Nemaria;
 import fr.shardaria.nemaria.client.sound.ModSounds;
 import fr.shardaria.nemaria.configuration.configs.ConfigBlocksItems;
 import fr.shardaria.nemaria.configuration.configs.ConfigExperiments;
+import fr.shardaria.nemaria.ModBlocks;
 import fr.shardaria.nemaria.world.generate.decorate.WorldGenCherryTrees;
+import fr.shardaria.nemaria.world.generate.decorate.WorldGenMangroveTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockSapling;
 import net.minecraft.client.renderer.texture.IIconRegister;
@@ -55,7 +57,13 @@ public class BlockModernSapling extends BlockSapling implements ISubBlocksBlock,
 		}
 	}
 
+	private static final WorldGenAbstractTree mangrove = new WorldGenMangroveTrees(true);
 	private static final WorldGenAbstractTree cherry = new WorldGenCherryTrees(true);
+
+	@Override
+	protected boolean canPlaceBlockOn(Block ground) {
+		return super.canPlaceBlockOn(ground) || ground == Blocks.clay || (ModBlocks.MUD.isEnabled() && ground == ModBlocks.MUD.get());
+	}
 
 	/**
 	 * MCP name: {@code growTree}
@@ -70,6 +78,11 @@ public class BlockModernSapling extends BlockSapling implements ISubBlocksBlock,
 		WorldGenAbstractTree tree = null;
 
 		switch (l) {
+			case 0:
+				if (ConfigExperiments.enableMangroveBlocks) {
+					tree = mangrove;
+				}
+				break;
 			case 1:
 				if (ConfigBlocksItems.enableCherryBlocks) {
 					tree = cherry;

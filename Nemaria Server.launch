@@ -13,6 +13,6 @@
     <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="Nemaria"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="nogui"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Nemaria"/>
-    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Xmx2G -Dfml.coreMods.load=fr.shardaria.nemaria.mixinplugin.NemariaEarlyMixins"/>
+    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Xmx1024M -Dfml.coreMods.load=fr.shardaria.nemaria.mixinplugin.NemariaEarlyMixins"/>
     <stringAttribute key="org.eclipse.jdt.launching.WORKING_DIRECTORY" value="${workspace_loc:Nemaria}/run/server"/>
 </launchConfiguration>

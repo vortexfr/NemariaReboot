@@ -24,7 +24,7 @@ import java.util.List;
 import java.util.Map;
 
 public class GuiGamemodeSwitcher extends GuiScreen {
-	private static final ResourceLocation TEXTURE = new ResourceLocation("textures/gui/container/gamemode_switcher.png");
+	private static final ResourceLocation TEXTURE = new ResourceLocation("nemaria:textures/gui/container/gamemode_switcher.png");
 
 	private static final int BUTTON_SIZE = 26;
 

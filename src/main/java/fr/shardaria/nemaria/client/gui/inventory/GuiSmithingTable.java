@@ -7,7 +7,7 @@ import net.minecraft.util.ResourceLocation;
 import org.lwjgl.opengl.GL11;
 
 public class GuiSmithingTable extends GuiContainer {
-	public static final ResourceLocation texturePath = new ResourceLocation("textures/gui/container/smithing.png");
+	public static final ResourceLocation texturePath = new ResourceLocation("nemaria:textures/gui/container/smithing.png");
 	public final ContainerSmithingTable container;
 
 	public GuiSmithingTable(ContainerSmithingTable container) {

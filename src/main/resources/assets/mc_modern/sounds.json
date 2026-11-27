@@ -8024,5 +8024,26 @@
       }
     ],
     "subtitle": "subtitles.block.grindstone.use"
+  },
+  "music.menu": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "mc_modern:music/menu/beginning_2",
+        "stream": true
+      },
+      {
+        "name": "mc_modern:music/menu/floating_trees",
+        "stream": true
+      },
+      {
+        "name": "mc_modern:music/menu/moog_city_2",
+        "stream": true
+      },
+      {
+        "name": "mc_modern:music/menu/mutation",
+        "stream": true
+      }
+    ]
   }
 }

@@ -14,6 +14,6 @@
     <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="Nemaria"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="--username Vartax"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="Nemaria"/>
-    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Xmx2G -Dfml.coreMods.load=fr.shardaria.nemaria.mixinplugin.NemariaEarlyMixins -Djava.library.path=${workspace_loc:Nemaria}/run/natives/lwjgl2"/>
+    <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Xmx4G -Dfml.coreMods.load=fr.shardaria.nemaria.mixinplugin.NemariaEarlyMixins -Djava.library.path=${workspace_loc:Nemaria}/run/natives/lwjgl2"/>
     <stringAttribute key="org.eclipse.jdt.launching.WORKING_DIRECTORY" value="${workspace_loc:Nemaria}/run/client"/>
 </launchConfiguration>

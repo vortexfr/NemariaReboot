@@ -31,7 +31,9 @@ import fr.shardaria.nemaria.client.GrayscaleWaterResourcePack;
 import fr.shardaria.nemaria.client.sound.ModSounds;
 import fr.shardaria.nemaria.command.CommandFill;
 import fr.shardaria.nemaria.command.CommandLocateEndCity;
+import fr.shardaria.nemaria.command.CommandTitle;
 import fr.shardaria.nemaria.command.CommandWorldBorder;
+import fr.shardaria.nemaria.network.PacketTitle;
 import fr.shardaria.nemaria.configuration.ConfigBase;
 import fr.shardaria.nemaria.configuration.configs.ConfigBlocksItems;
 import fr.shardaria.nemaria.configuration.configs.ConfigExperiments;
@@ -126,70 +128,9 @@ public class Nemaria {
 
     public static SimpleNetworkWrapper networkWrapper;
 
-    public static CreativeTabs creativeTabItems = new CreativeTabs(Tags.MOD_ID + ".items") {
-        @Override
-        public Item getTabIconItem() {
-            return ModItems.RAW_ORE.isEnabled() ? ModItems.RAW_ORE.get()
-                    : ModItems.NETHERITE_SCRAP.isEnabled() ? ModItems.NETHERITE_SCRAP.get()
-                    : ModItems.PRISMARINE_SHARD.isEnabled() ? ModItems.PRISMARINE_SHARD.get()
-                    : Items.magma_cream;
-        }
+    public static CreativeTabs creativeTabItems = CreativeTabs.tabMisc;
 
-        @Override
-        public void displayAllReleventItems(List<ItemStack> p_78018_1_) {
-            for (byte i = 1; i <= 3; i++) {
-                ItemStack firework = new ItemStack(Items.fireworks);
-                NBTTagCompound nbt = new NBTTagCompound();
-                NBTTagCompound nbt2 = new NBTTagCompound();
-                nbt2.setByte("Flight", i);
-                nbt.setTag("Fireworks", nbt2);
-                firework.setTagCompound(nbt);
-                p_78018_1_.add(firework);
-            }
-            for (int i : ModEntityList.eggIDs) {
-                p_78018_1_.add(new ItemStack(Items.spawn_egg, 1, i));
-            }
-            super.displayAllReleventItems(p_78018_1_);
-        }
-    };
-
-    public static CreativeTabs creativeTabBlocks = new CreativeTabs(Tags.MOD_ID + ".blocks") {
-        @Override
-        public Item getTabIconItem() {
-            return ModBlocks.COPPER_BLOCK.isEnabled() ? ModBlocks.COPPER_BLOCK.getItem()
-                    : ModBlocks.CHERRY_LOG.isEnabled() ? ModBlocks.CHERRY_LOG.getItem()
-                    : ModBlocks.SMOKER.isEnabled() ? ModBlocks.SMOKER.getItem()
-                    : ModBlocks.CHORUS_FLOWER.isEnabled() ? ModBlocks.CHORUS_FLOWER.getItem()
-                    : Item.getItemFromBlock(Blocks.ender_chest);
-        }
-
-        @Override
-        public void displayAllReleventItems(List<ItemStack> list) {
-            list.add(new ItemStack(Blocks.mob_spawner));
-            super.displayAllReleventItems(list);
-
-            // Remove the sign items from the list; we'll add them back in a moment
-            Iterator<ItemStack> iterator = list.iterator();
-            while (iterator.hasNext()) {
-                ItemStack stack = iterator.next();
-                for (ModItems sign : ModItems.OLD_SIGN_ITEMS) {
-                    if (stack.getItem() == sign.get()) {
-                        iterator.remove();
-                    }
-                }
-            }
-
-            // Add the sign items back sorted by block ID instead of item ID
-            for (ModItems sign : ModItems.OLD_SIGN_ITEMS) {
-                for (ItemStack stack : list) {
-                    if (Item.getIdFromItem(stack.getItem()) > Block.getIdFromBlock(((ItemWoodSign) sign.get()).getSignBlock())) {
-                        list.add(list.indexOf(stack), sign.newItemStack());
-                        break;
-                    }
-                }
-            }
-        }
-    };
+    public static CreativeTabs creativeTabBlocks = CreativeTabs.tabBlock;
 
     static final String NETHER_FORTRESS = "netherFortress";
     private static Field fortressWeightedField;
@@ -271,6 +212,7 @@ public class Nemaria {
         networkWrapper.registerMessage(AttackYawHandler.class, AttackYawMessage.class, 7, Side.CLIENT);
         networkWrapper.registerMessage(PacketWorldBorder.Handler.class, PacketWorldBorder.class, 8, Side.CLIENT);
         networkWrapper.registerMessage(PacketSweepParticles.Handler.class, PacketSweepParticles.class, 9, Side.CLIENT);
+        networkWrapper.registerMessage(PacketTitle.Handler.class, PacketTitle.class, 10, Side.CLIENT);
     }
 
     @Mod.EventHandler
@@ -401,6 +343,29 @@ public class Nemaria {
         BeePlantRegistry.init();
         PistonBehaviorRegistry.init();
         DripOperationRegistry.init();
+
+        if (ConfigExperiments.enableMangroveBlocks && fr.shardaria.nemaria.configuration.configs.ConfigWorld.mangroveSwampID >= 0) {
+            int biomeId = fr.shardaria.nemaria.configuration.configs.ConfigWorld.mangroveSwampID;
+            net.minecraft.world.biome.BiomeGenBase[] arr = net.minecraft.world.biome.BiomeGenBase.getBiomeGenArray();
+            if (biomeId < arr.length && arr[biomeId] != null) {
+                for (int i = 40; i < arr.length; i++) {
+                    if (arr[i] == null) {
+                        biomeId = i;
+                        break;
+                    }
+                }
+            }
+            if (biomeId >= 0 && biomeId < arr.length && arr[biomeId] == null) {
+                fr.shardaria.nemaria.world.biome.BiomeMangroveSwamp mangroveSwamp = new fr.shardaria.nemaria.world.biome.BiomeMangroveSwamp(biomeId);
+                net.minecraftforge.common.BiomeManager.addBiome(net.minecraftforge.common.BiomeManager.BiomeType.WARM,
+                        new net.minecraftforge.common.BiomeManager.BiomeEntry(mangroveSwamp, fr.shardaria.nemaria.configuration.configs.ConfigWorld.mangroveSwampWeight));
+                net.minecraftforge.common.BiomeManager.addSpawnBiome(mangroveSwamp);
+                net.minecraftforge.common.BiomeDictionary.registerBiomeType(mangroveSwamp,
+                        net.minecraftforge.common.BiomeDictionary.Type.SWAMP,
+                        net.minecraftforge.common.BiomeDictionary.Type.WET,
+                        net.minecraftforge.common.BiomeDictionary.Type.HOT);
+            }
+        }
     }
 
     @Mod.EventHandler
@@ -480,6 +445,8 @@ public class Nemaria {
             event.registerServerCommand(new CommandLocateEndCity());
         }
         event.registerServerCommand(new CommandWorldBorder());
+        event.registerServerCommand(new CommandTitle());
+        event.registerServerCommand(new fr.shardaria.nemaria.command.CommandLocate());
     }
 
     /**
