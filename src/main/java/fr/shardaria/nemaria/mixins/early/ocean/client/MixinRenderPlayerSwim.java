@@ -30,7 +30,7 @@ public class MixinRenderPlayerSwim {
             if (swim > 0.0F) {
                 float pitch = player.isInWater() ? -90.0F - player.rotationPitch : -90.0F;
                 GL11.glRotatef(swim * pitch, 1.0F, 0.0F, 0.0F);
-                GL11.glTranslatef(0.0F, -0.45F * swim, 0.0F);
+                GL11.glTranslatef(0.0F, 0.2F * swim, -0.2F * swim);
             }
         }
     }

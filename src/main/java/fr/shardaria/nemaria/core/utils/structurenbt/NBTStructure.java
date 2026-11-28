@@ -374,7 +374,7 @@ public class NBTStructure {
 	}
 
 	public static String getBlockNamespaceFromNBT(NBTTagCompound nbt) {
-		return nbt.getString("Name");
+		return nbt.hasKey("Name") ? nbt.getString("Name") : nbt.getString("id");
 	}
 
 	/**
@@ -425,7 +425,8 @@ public class NBTStructure {
 	@SuppressWarnings("unchecked")
 	public static Map<String, String> getProperties(NBTTagCompound compound) {
 		Map<String, String> map = new HashMap<>();
-		for (Map.Entry<String, NBTBase> props : (Set<Map.Entry<String, NBTBase>>) compound.getCompoundTag("Properties").tagMap.entrySet()) {
+		NBTTagCompound propsTag = compound.hasKey("Properties") ? compound.getCompoundTag("Properties") : compound.getCompoundTag("properties");
+		for (Map.Entry<String, NBTBase> props : (Set<Map.Entry<String, NBTBase>>) propsTag.tagMap.entrySet()) {
 			if (props.getValue().getId() == 8) {
 				map.put(props.getKey(), ((NBTTagString) props.getValue()).func_150285_a_()); // getString
 			}

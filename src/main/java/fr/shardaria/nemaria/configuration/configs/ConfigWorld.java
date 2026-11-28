@@ -64,6 +64,7 @@ public class ConfigWorld extends ConfigBase {
 	public static int soulSandValleyID;
 	public static int basaltDeltasID;
 	public static int mangroveSwampID;
+	public static int paleGardenID;
 
 	public static int netherWastesWeight;
 	public static int crimsonForestWeight;
@@ -71,6 +72,7 @@ public class ConfigWorld extends ConfigBase {
 	public static int soulSandValleyWeight;
 	public static int basaltDeltasWeight;
 	public static int mangroveSwampWeight;
+	public static int paleGardenWeight;
 
 	public static boolean oldHuskSpawning;
 	public static boolean oldStraySpawning;
@@ -188,6 +190,7 @@ public class ConfigWorld extends ConfigBase {
 		soulSandValleyID = getInt("soulSandValleyID", catBiomes, 202, -1, 65536, "Set to -1 to disable the generation of Soul Sand Valleys. To use an ID above 255, EndlessIDs is required.");
 		basaltDeltasID = getInt("basaltDeltasID", catBiomes, 203, -1, 65536, "Set to -1 to disable the generation of Basalt Deltas. To use an ID above 255, EndlessIDs is required.");
 		mangroveSwampID = getInt("mangroveSwampID", catBiomes, 204, -1, 65536, "Set to -1 to disable the generation of Mangrove Swamps.");
+		paleGardenID = getInt("paleGardenID", catBiomes, 205, -1, 65536, "Set to -1 to disable the generation of Pale Gardens.");
 
 
 		netherWastesWeight = getInt("netherWastesWeight", catBiomes, 30, 1, Byte.MAX_VALUE, "How likely the Nether Wastes biome should generate compared to other Nether biomes.");
@@ -196,6 +199,7 @@ public class ConfigWorld extends ConfigBase {
 		soulSandValleyWeight = getInt("soulSandValleyWeight", catBiomes, 10, 1, Byte.MAX_VALUE, "How likely the Soul Sand Valley biome should generate compared to other Nether biomes.");
 		basaltDeltasWeight = getInt("basaltDeltasWeight", catBiomes, 10, 1, Byte.MAX_VALUE, "How likely the Basalt Deltas biome should generate compared to other Nether biomes.");
 		mangroveSwampWeight = getInt("mangroveSwampWeight", catBiomes, 8, 1, Byte.MAX_VALUE, "How likely the Mangrove Swamp biome should generate in Warm climate zones.");
+		paleGardenWeight = getInt("paleGardenWeight", catBiomes, 6, 1, Byte.MAX_VALUE, "How likely the Pale Garden biome should generate.");
 
 		tileReplacementMode = getInt("tileReplacementMode", catMisc, 0, -1, 1, "Replace old Brewing Stands/Enchanting Tables/Daylight Sensors/Beacons with new one on the fly.\n-1 = Disabled, no conversion even if the replacement tile entities are on\n0 = Convert the vanilla tile entities to their Et Futurum versions\n1 = Convert Et Futurum replacement tile entities back to default ones. Useful if you want to turn those off.");
 		oldHuskSpawning = getBoolean("oldHuskSpawning", catMisc, false, "Enables the old husk spawning logic. Instead of replacing 80% of zombies exposed to the sky in the right biomes, they'll reduce the spawn rate of normal zombies and spawn anywhere in the correct biomes.\nOptiFine breaks the sky-exposure behavior so this option will be forced on when OptiFine is detected.");

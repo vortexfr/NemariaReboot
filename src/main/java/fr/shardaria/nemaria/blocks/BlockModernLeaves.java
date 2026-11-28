@@ -8,6 +8,7 @@ import fr.shardaria.nemaria.client.sound.ModSounds;
 import fr.shardaria.nemaria.configuration.configs.ConfigBlocksItems;
 import fr.shardaria.nemaria.configuration.configs.ConfigExperiments;
 import net.minecraft.block.Block;
+import net.minecraft.block.IGrowable;
 import net.minecraft.block.material.Material;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
@@ -19,7 +20,7 @@ import fr.shardaria.nemaria.hogutils.api.blocksanditems.block.IMultiBlockSound;
 import java.util.List;
 import java.util.Random;
 
-public class BlockModernLeaves extends BaseLeaves implements IMultiBlockSound {
+public class BlockModernLeaves extends BaseLeaves implements IMultiBlockSound, IGrowable {
 
 	public BlockModernLeaves() {
 		super("mangrove", "cherry");
@@ -84,9 +85,25 @@ public class BlockModernLeaves extends BaseLeaves implements IMultiBlockSound {
 	}
 
 	@Override
-	
 	public Block.SoundType getSoundType(World world, int x, int y, int z, SoundMode type) {
 		int meta = world.getBlockMetadata(x, y, z);
 		return meta == 1 || meta == 5 || meta == 9 || meta == 13 ? ModSounds.soundCherryLeaves : stepSound;
+	}
+
+	@Override
+	public boolean func_149851_a(World world, int x, int y, int z, boolean isClient) {
+		return (world.getBlockMetadata(x, y, z) & 3) == 0 && world.isAirBlock(x, y - 1, z);
+	}
+
+	@Override
+	public boolean func_149852_a(World world, Random rand, int x, int y, int z) {
+		return true;
+	}
+
+	@Override
+	public void func_149853_b(World world, Random rand, int x, int y, int z) {
+		if (ModBlocks.SAPLING.isEnabled() && world.isAirBlock(x, y - 1, z)) {
+			world.setBlock(x, y - 1, z, ModBlocks.SAPLING.get(), 0, 2);
+		}
 	}
 }

@@ -366,6 +366,31 @@ public class Nemaria {
                         net.minecraftforge.common.BiomeDictionary.Type.HOT);
             }
         }
+
+        if (fr.shardaria.nemaria.configuration.configs.ConfigWorld.paleGardenID >= 0) {
+            int biomeId = fr.shardaria.nemaria.configuration.configs.ConfigWorld.paleGardenID;
+            net.minecraft.world.biome.BiomeGenBase[] arr = net.minecraft.world.biome.BiomeGenBase.getBiomeGenArray();
+            if (biomeId < arr.length && arr[biomeId] != null) {
+                for (int i = 40; i < arr.length; i++) {
+                    if (arr[i] == null) {
+                        biomeId = i;
+                        break;
+                    }
+                }
+            }
+            if (biomeId >= 0 && biomeId < arr.length && arr[biomeId] == null) {
+                fr.shardaria.nemaria.world.biome.BiomePaleGarden paleGarden = new fr.shardaria.nemaria.world.biome.BiomePaleGarden(biomeId);
+                net.minecraftforge.common.BiomeManager.addBiome(net.minecraftforge.common.BiomeManager.BiomeType.COOL,
+                        new net.minecraftforge.common.BiomeManager.BiomeEntry(paleGarden, fr.shardaria.nemaria.configuration.configs.ConfigWorld.paleGardenWeight));
+                net.minecraftforge.common.BiomeManager.addBiome(net.minecraftforge.common.BiomeManager.BiomeType.WARM,
+                        new net.minecraftforge.common.BiomeManager.BiomeEntry(paleGarden, fr.shardaria.nemaria.configuration.configs.ConfigWorld.paleGardenWeight));
+                net.minecraftforge.common.BiomeManager.addSpawnBiome(paleGarden);
+                net.minecraftforge.common.BiomeDictionary.registerBiomeType(paleGarden,
+                        net.minecraftforge.common.BiomeDictionary.Type.FOREST,
+                        net.minecraftforge.common.BiomeDictionary.Type.SPOOKY,
+                        net.minecraftforge.common.BiomeDictionary.Type.DENSE);
+            }
+        }
     }
 
     @Mod.EventHandler

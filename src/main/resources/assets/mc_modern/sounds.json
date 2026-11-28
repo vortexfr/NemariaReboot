@@ -8045,5 +8045,65 @@
         "stream": true
       }
     ]
+  },
+  "mob.creaking.activate": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_activate"]
+  },
+  "mob.creaking.attack": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_attack1", "mc_modern:mob/creaking/creaking_attack2", "mc_modern:mob/creaking/creaking_attack3", "mc_modern:mob/creaking/creaking_attack4"]
+  },
+  "mob.creaking.deactivate": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_deactivate"]
+  },
+  "mob.creaking.death": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_death"]
+  },
+  "mob.creaking.freeze": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_freeze1", "mc_modern:mob/creaking/creaking_freeze2", "mc_modern:mob/creaking/creaking_freeze3", "mc_modern:mob/creaking/creaking_freeze4"]
+  },
+  "mob.creaking.idle": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_idle1", "mc_modern:mob/creaking/creaking_idle2", "mc_modern:mob/creaking/creaking_idle3", "mc_modern:mob/creaking/creaking_idle4", "mc_modern:mob/creaking/creaking_idle5", "mc_modern:mob/creaking/creaking_idle6"]
+  },
+  "mob.creaking.spawn": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_spawn"]
+  },
+  "mob.creaking.step": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_step1", "mc_modern:mob/creaking/creaking_step2", "mc_modern:mob/creaking/creaking_step3", "mc_modern:mob/creaking/creaking_step4", "mc_modern:mob/creaking/creaking_step5"]
+  },
+  "mob.creaking.sway": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_sway1", "mc_modern:mob/creaking/creaking_sway2", "mc_modern:mob/creaking/creaking_sway3", "mc_modern:mob/creaking/creaking_sway4"]
+  },
+  "mob.creaking.twitch": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_twitch"]
+  },
+  "mob.creaking.unfreeze": {
+    "category": "hostile",
+    "sounds": ["mc_modern:mob/creaking/creaking_unfreeze1", "mc_modern:mob/creaking/creaking_unfreeze2", "mc_modern:mob/creaking/creaking_unfreeze3"]
+  },
+  "block.creaking_heart.idle": {
+    "category": "block",
+    "sounds": ["mc_modern:block/creaking_heart/creaking_heart_idle1", "mc_modern:block/creaking_heart/creaking_heart_idle2", "mc_modern:block/creaking_heart/creaking_heart_idle3", "mc_modern:block/creaking_heart/creaking_heart_idle4"]
+  },
+  "block.creaking_heart.spawn": {
+    "category": "block",
+    "sounds": ["mc_modern:block/creaking_heart/creaking_heart_spawnmob"]
+  },
+  "block.eyeblossom.open": {
+    "category": "block",
+    "sounds": ["mc_modern:block/eyeblossom/eyeblossom_open1", "mc_modern:block/eyeblossom/eyeblossom_open2", "mc_modern:block/eyeblossom/eyeblossom_open3", "mc_modern:block/eyeblossom/eyeblossom_open4"]
+  },
+  "block.eyeblossom.close": {
+    "category": "block",
+    "sounds": ["mc_modern:block/eyeblossom/eyeblossom_close1", "mc_modern:block/eyeblossom/eyeblossom_close2", "mc_modern:block/eyeblossom/eyeblossom_close3"]
   }
 }

@@ -24,10 +24,14 @@ public abstract class MixinEntityPlayerSPSwim extends AbstractClientPlayer {
 
     @Inject(method = "onLivingUpdate", at = @At("TAIL"))
     private void nemaria$allowUnderwaterSprint(CallbackInfo ci) {
-        if (this.isInWater() && !this.isSprinting() && this.movementInput != null && this.movementInput.moveForward >= 0.8F) {
-            boolean sprintKey = Minecraft.getMinecraft().gameSettings.keyBindSprint.getIsKeyPressed();
-            if (sprintKey && (this.getFoodStats().getFoodLevel() > 6 || this.capabilities.allowFlying)) {
-                this.setSprinting(true);
+        if (this.isInWater() && this.movementInput != null) {
+            if (this.movementInput.moveForward >= 0.8F) {
+                boolean sprintKey = Minecraft.getMinecraft().gameSettings.keyBindSprint.getIsKeyPressed();
+                if (!this.isSprinting() && sprintKey && (this.getFoodStats().getFoodLevel() > 6 || this.capabilities.allowFlying)) {
+                    this.setSprinting(true);
+                }
+            } else if (this.isSprinting()) {
+                this.setSprinting(false);
             }
         }
     }

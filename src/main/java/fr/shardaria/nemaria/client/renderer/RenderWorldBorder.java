@@ -35,6 +35,10 @@ public class RenderWorldBorder {
 
         WorldBorderData border = WorldBorderManager.getClientBorder();
         long now = System.currentTimeMillis();
+        double currentSize = border.getCurrentSize(now);
+        if (currentSize <= 0.0D || currentSize >= 59999968.0D) {
+            return;
+        }
         double renderDist = mc.gameSettings.renderDistanceChunks * 16.0D;
         double distFromEdge = border.getDistanceFromBorder(player.posX, player.posZ, now);
         if (distFromEdge > renderDist) {

@@ -51,6 +51,10 @@ public class CommandLocate extends CommandBase {
             locateBiome(sender, world, pos, "Mangrove Swamp");
             return;
         }
+        if ("pale_garden".equalsIgnoreCase(target) || "pale".equalsIgnoreCase(target)) {
+            locateBiome(sender, world, pos, "Pale Garden");
+            return;
+        }
 
         String structureName = mapStructureName(target);
         if (structureName == null) {
@@ -78,8 +82,8 @@ public class CommandLocate extends CommandBase {
                     int bx = origin.posX + dx;
                     int bz = origin.posZ + dz;
                     BiomeGenBase b = world.getBiomeGenForCoords(bx, bz);
-                    if (b instanceof BiomeMangroveSwamp || (b != null && biomeName.equalsIgnoreCase(b.biomeName))) {
-                        sendFoundMessage(sender, "Mangrove Swamp", bx, 70, bz, origin);
+                    if (b != null && biomeName.equalsIgnoreCase(b.biomeName)) {
+                        sendFoundMessage(sender, biomeName, bx, 70, bz, origin);
                         return;
                     }
                 }
@@ -126,7 +130,7 @@ public class CommandLocate extends CommandBase {
     public List addTabCompletionOptions(ICommandSender sender, String[] args) {
         if (args.length == 1) {
             return getListOfStringsMatchingLastWord(args,
-                    "Village", "Mangrove_Swamp", "Stronghold", "Mineshaft", "Temple", "Monument", "Fortress");
+                    "Village", "Mangrove_Swamp", "Pale_Garden", "Stronghold", "Mineshaft", "Temple", "Monument", "Fortress");
         }
         return null;
     }

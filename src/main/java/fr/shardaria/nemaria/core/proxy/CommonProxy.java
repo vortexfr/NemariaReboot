@@ -131,6 +131,9 @@ public class CommonProxy implements IGuiHandler {
 		if (ModBlocks.CAMPFIRE.isEnabled() || ModBlocks.SOUL_CAMPFIRE.isEnabled()) {
 			GameRegistry.registerTileEntity(TileEntityCampfire.class, Utils.getUnlocalisedName("campfire"));
 		}
+		if (ModBlocks.CREAKING_HEART.isEnabled()) {
+			GameRegistry.registerTileEntity(TileEntityCreakingHeart.class, Utils.getUnlocalisedName("creaking_heart"));
+		}
 		if (ConfigEntities.enableRabbit) {
 			ModEntityList.registerEntity(EntityRabbit.class, "rabbit", 3, Nemaria.instance, 80, 3, true, 0x995F40, 0x734831);
 
@@ -285,6 +288,7 @@ public class CommonProxy implements IGuiHandler {
 		ModEntityList.registerEntity(EntitySalmon.class, "salmon", 28, Nemaria.instance, 64, 3, true, 0xA00F10, 0x0E8474);
 		ModEntityList.registerEntity(EntityPufferfish.class, "pufferfish", 29, Nemaria.instance, 64, 3, true, 0xF6B201, 0x37C3F2);
 		ModEntityList.registerEntity(EntityTropicalFish.class, "tropical_fish", 30, Nemaria.instance, 64, 3, true, 0xEF6915, 0xFFF9EF);
+		ModEntityList.registerEntity(EntityCreaking.class, "creaking", 31, Nemaria.instance, 80, 3, true, 0x5F5F5F, 0xFC7713);
 
 		EntityRegistry.addSpawn(EntityCod.class, 10, 3, 6, EnumCreatureType.waterCreature, BiomeGenBase.ocean, BiomeGenBase.deepOcean);
 		EntityRegistry.addSpawn(EntitySalmon.class, 8, 2, 5, EnumCreatureType.waterCreature, BiomeGenBase.ocean, BiomeGenBase.deepOcean, BiomeGenBase.river);

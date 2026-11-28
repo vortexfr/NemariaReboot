@@ -66,19 +66,24 @@ public abstract class MixinEntityPlayerSwim extends EntityLivingBase implements 
 
     @Inject(method = "getEyeHeight", at = @At("HEAD"), cancellable = true)
     private void nemaria$swimEyeHeight(CallbackInfoReturnable<Float> cir) {
-        if (this.nemaria$isSwimming() && !this.isPlayerSleeping()) {
-            cir.setReturnValue(0.4F);
+        if (this.nemaria$swimAmount > 0.01F && !this.isPlayerSleeping()) {
+            float defaultEye = 1.62F;
+            cir.setReturnValue(defaultEye + (0.4F - defaultEye) * this.nemaria$swimAmount);
         }
     }
 
     @Inject(method = "moveEntityWithHeading", at = @At("HEAD"))
     private void nemaria$swimSpeedAndPitch(float strafe, float forward, CallbackInfo ci) {
-        if (this.nemaria$isSwimming() && !this.capabilities.isFlying && forward > 0.0F) {
-            Vec3 look = this.getLookVec();
-            double speedBoost = 0.032D;
-            this.motionX += look.xCoord * speedBoost;
-            this.motionY += look.yCoord * speedBoost;
-            this.motionZ += look.zCoord * speedBoost;
+        if (this.nemaria$isSwimming() && !this.capabilities.isFlying) {
+            // Counteract 1.7.10 water gravity so the player swims cleanly along look pitch
+            this.motionY += 0.02D;
+            if (forward > 0.0F) {
+                Vec3 look = this.getLookVec();
+                double speedBoost = 0.028D;
+                this.motionX += look.xCoord * speedBoost;
+                this.motionY += look.yCoord * speedBoost;
+                this.motionZ += look.zCoord * speedBoost;
+            }
         }
     }
 }

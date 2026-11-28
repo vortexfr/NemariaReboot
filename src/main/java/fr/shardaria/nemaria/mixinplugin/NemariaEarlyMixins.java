@@ -370,6 +370,7 @@ public class NemariaEarlyMixins implements IFMLLoadingPlugin, IEarlyMixinLoader 
 			allMixins.add("early.client.MixinMusicTicker");
 			allMixins.add("early.client.MixinGuiOptionsModern");
 			allMixins.add("early.client.MixinGuiControlsModern");
+			allMixins.add("early.client.MixinGuiCreateWorldModern");
 		}
 
 		return allMixins;

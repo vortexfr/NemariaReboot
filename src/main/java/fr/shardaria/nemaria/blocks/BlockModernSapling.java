@@ -62,7 +62,21 @@ public class BlockModernSapling extends BlockSapling implements ISubBlocksBlock,
 
 	@Override
 	protected boolean canPlaceBlockOn(Block ground) {
-		return super.canPlaceBlockOn(ground) || ground == Blocks.clay || (ModBlocks.MUD.isEnabled() && ground == ModBlocks.MUD.get());
+		return super.canPlaceBlockOn(ground) || ground == Blocks.clay
+				|| (ModBlocks.MUD.isEnabled() && ground == ModBlocks.MUD.get())
+				|| (ModBlocks.MUDDY_MANGROVE_ROOTS.isEnabled() && ground == ModBlocks.MUDDY_MANGROVE_ROOTS.get());
+	}
+
+	@Override
+	public boolean canBlockStay(World world, int x, int y, int z) {
+		int meta = world.getBlockMetadata(x, y, z) & 7;
+		if (meta == 0 && ModBlocks.LEAVES.isEnabled()) {
+			Block above = world.getBlock(x, y + 1, z);
+			if (above == ModBlocks.LEAVES.get() && (world.getBlockMetadata(x, y + 1, z) & 3) == 0) {
+				return true;
+			}
+		}
+		return super.canBlockStay(world, x, y, z);
 	}
 
 	/**

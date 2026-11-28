@@ -19,14 +19,6 @@ public class MixinEntityRendererSwim {
 
     @Inject(method = "orientCamera", at = @At("TAIL"))
     private void nemaria$adjustThirdPersonForSwim(float partialTicks, CallbackInfo ci) {
-        if (this.mc.gameSettings.thirdPersonView > 0 && this.mc.renderViewEntity instanceof ISwimPlayer) {
-            if (this.mc.renderViewEntity instanceof IElytraPlayer && ((IElytraPlayer) this.mc.renderViewEntity).etfu$isElytraFlying()) {
-                return;
-            }
-            float swim = ((ISwimPlayer) this.mc.renderViewEntity).nemaria$getSwimAmount(partialTicks);
-            if (swim > 0.0F) {
-                GL11.glTranslatef(0.0F, 1.22F * swim, 0.0F);
-            }
-        }
+        // Eye height is already smoothly interpolated via MixinEntityPlayerSwim.getEyeHeight
     }
 }

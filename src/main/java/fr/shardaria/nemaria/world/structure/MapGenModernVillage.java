@@ -54,23 +54,33 @@ public class MapGenModernVillage extends MapGenVillage {
 
         @Override
         public Block getBlockFromNamespace(String name, Map<String, String> properties) {
-            if ("minecraft:jigsaw".equals(name)) {
+            if ("minecraft:air".equals(name) || "minecraft:cave_air".equals(name) || "minecraft:jigsaw".equals(name)) {
                 return Blocks.air;
             }
             if ("minecraft:structure_void".equals(name)) {
                 return null;
             }
-            if ("minecraft:bell".equals(name)) {
-                return ModBlocks.BELL.get();
+            if ("minecraft:bell".equals(name) && ModBlocks.BELL.isEnabled()) return ModBlocks.BELL.get();
+            if ("minecraft:campfire".equals(name) && ModBlocks.CAMPFIRE.isEnabled()) return ModBlocks.CAMPFIRE.get();
+            if ("minecraft:lectern".equals(name) && ModBlocks.LECTERN.isEnabled()) return ModBlocks.LECTERN.get();
+            if ("minecraft:grindstone".equals(name) && ModBlocks.GRINDSTONE.isEnabled()) return ModBlocks.GRINDSTONE.get();
+            if ("minecraft:barrel".equals(name) && ModBlocks.BARREL.isEnabled()) return ModBlocks.BARREL.get();
+            if ("minecraft:smoker".equals(name) && ModBlocks.SMOKER.isEnabled()) return ModBlocks.SMOKER.get();
+            if ("minecraft:blast_furnace".equals(name) && ModBlocks.BLAST_FURNACE.isEnabled()) return ModBlocks.BLAST_FURNACE.get();
+            if ("minecraft:composter".equals(name) && ModBlocks.COMPOSTER.isEnabled()) return ModBlocks.COMPOSTER.get();
+            if ("minecraft:cartography_table".equals(name) && ModBlocks.CARTOGRAPHY_TABLE.isEnabled()) return ModBlocks.CARTOGRAPHY_TABLE.get();
+            if ("minecraft:fletching_table".equals(name) && ModBlocks.FLETCHING_TABLE.isEnabled()) return ModBlocks.FLETCHING_TABLE.get();
+            if ("minecraft:loom".equals(name) && ModBlocks.LOOM.isEnabled()) return ModBlocks.LOOM.get();
+            if ("minecraft:stonecutter".equals(name) && ModBlocks.STONECUTTER.isEnabled()) return ModBlocks.STONECUTTER.get();
+            if ("minecraft:lantern".equals(name) && ModBlocks.LANTERN.isEnabled()) return ModBlocks.LANTERN.get();
+            if ("minecraft:smooth_stone".equals(name) && ModBlocks.SMOOTH_STONE.isEnabled()) return ModBlocks.SMOOTH_STONE.get();
+            if (("minecraft:dirt_path".equals(name) || "minecraft:grass_path".equals(name)) && ModBlocks.GRASS_PATH.isEnabled()) return ModBlocks.GRASS_PATH.get();
+            if ("minecraft:stripped_oak_log".equals(name) || "minecraft:stripped_spruce_log".equals(name)
+                    || "minecraft:stripped_birch_log".equals(name) || "minecraft:stripped_jungle_log".equals(name)) {
+                return ModBlocks.LOG_STRIPPED.isEnabled() ? ModBlocks.LOG_STRIPPED.get() : Blocks.log;
             }
-            if ("minecraft:campfire".equals(name)) {
-                return ModBlocks.CAMPFIRE.get();
-            }
-            if ("minecraft:lectern".equals(name)) {
-                return ModBlocks.LECTERN.get();
-            }
-            if ("minecraft:grindstone".equals(name)) {
-                return ModBlocks.GRINDSTONE.get();
+            if ("minecraft:stripped_acacia_log".equals(name) || "minecraft:stripped_dark_oak_log".equals(name)) {
+                return ModBlocks.LOG2_STRIPPED.isEnabled() ? ModBlocks.LOG2_STRIPPED.get() : Blocks.log2;
             }
             return super.getBlockFromNamespace(name, properties);
         }

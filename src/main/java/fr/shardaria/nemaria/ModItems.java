@@ -107,6 +107,8 @@ public enum ModItems {
 	COOKED_SALMON(true, new BaseFood(6, 0.8F, false).setNames("cooked_salmon").setTextureName("nemaria:cooked_salmon")),
 	PUFFERFISH(true, new BaseFood(1, 0.1F, false).setNames("pufferfish").setPotionEffect(Potion.poison.id, 60, 1, 1.0F).setTextureName("nemaria:pufferfish")),
 	TROPICAL_FISH(true, new BaseFood(1, 0.1F, false).setNames("tropical_fish").setTextureName("nemaria:tropical_fish")),
+	RESIN_CLUMP(true, new BaseItem().setNames("resin_clump").setTextureName("nemaria:resin_clump")),
+	RESIN_BRICK(true, new BaseItem().setNames("resin_brick").setTextureName("nemaria:resin_brick")),
 	COD_BUCKET(true, new ItemFishBucket(ItemFishBucket.FishType.COD)),
 	SALMON_BUCKET(true, new ItemFishBucket(ItemFishBucket.FishType.SALMON)),
 	PUFFERFISH_BUCKET(true, new ItemFishBucket(ItemFishBucket.FishType.PUFFERFISH)),

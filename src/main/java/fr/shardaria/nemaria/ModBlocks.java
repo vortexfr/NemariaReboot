@@ -486,6 +486,29 @@ public enum ModBlocks {
 	ROSE(ConfigTweaks.enableRoses, new BlockOldRose()),
 	OLD_GRAVEL(ConfigTweaks.enableOldGravel, new BlockOldGravel()),
 
+	// Pale Garden (1.21.4 / 26.3)
+	PALE_OAK_LOG(true, new BaseLog("pale_oak")),
+	PALE_OAK_PLANKS(true, new BaseBlock(Material.wood).setNames("pale_oak_planks").setBlockSound(Block.soundTypeWood).setHardness(2.0F).setResistance(5.0F)),
+	PALE_OAK_STAIRS(true, new BaseStairs(PALE_OAK_PLANKS.get(), 0).setUnlocalizedNameWithPrefix("pale_oak")),
+	PALE_OAK_SLAB(true, new BaseSlab(false, Material.wood, "pale_oak_planks").setNames("pale_oak_slab").setBlockSound(Block.soundTypeWood).setHardness(2.0F).setResistance(5.0F)),
+	DOUBLE_PALE_OAK_SLAB(true, new BaseSlab(true, Material.wood, "pale_oak_planks").setNames("pale_oak_slab").setBlockSound(Block.soundTypeWood).setHardness(2.0F).setResistance(5.0F)),
+	PALE_OAK_DOOR(true, new BaseDoor("pale_oak")),
+	PALE_OAK_TRAPDOOR(true, new BaseTrapdoor("pale_oak")),
+	PALE_OAK_LEAVES(true, new BlockPaleOakLeaves()),
+	PALE_OAK_SAPLING(true, new BlockPaleOakSapling()),
+	PALE_MOSS_BLOCK(true, new BaseBlock(Material.grass).setNames("pale_moss_block").setBlockSound(Block.soundTypeGrass).setHardness(0.1F).setBlockTextureName("nemaria:pale_moss_block")),
+	PALE_MOSS_CARPET(true, new BlockPaleMossCarpet()),
+	PALE_HANGING_MOSS(true, new BlockPaleHangingMoss()),
+	EYEBLOSSOM(true, new BlockEyeblossom()),
+	CREAKING_HEART(true, new BlockCreakingHeart()),
+	RESIN_BLOCK(true, new BaseBlock(Material.rock).setNames("resin_block").setBlockSound(Block.soundTypeStone).setHardness(0.0F).setBlockTextureName("nemaria:resin_block")),
+	RESIN_BRICKS(true, new BaseBlock(Material.rock).setNames("resin_bricks").setToolClass("pickaxe", 0).setHardness(1.5F).setResistance(6.0F).setBlockTextureName("nemaria:resin_bricks")),
+	CHISELED_RESIN_BRICKS(true, new BaseBlock(Material.rock).setNames("chiseled_resin_bricks").setToolClass("pickaxe", 0).setHardness(1.5F).setResistance(6.0F).setBlockTextureName("nemaria:chiseled_resin_bricks")),
+	RESIN_BRICK_STAIRS(true, new BaseStairs(RESIN_BRICKS.get(), 0).setUnlocalizedNameWithPrefix("resin_brick")),
+	RESIN_BRICK_SLAB(true, new BaseSlab(false, Material.rock, "resin_bricks").setNames("resin_brick_slab").setHardness(1.5F).setResistance(6.0F)),
+	DOUBLE_RESIN_BRICK_SLAB(true, new BaseSlab(true, Material.rock, "resin_bricks").setNames("resin_brick_slab").setHardness(1.5F).setResistance(6.0F)),
+	RESIN_BRICK_WALL(true, new BaseWall(Material.rock, "nemaria:resin_bricks").setNames("resin_brick_wall").setHardness(1.5F).setResistance(6.0F)),
+
 	//Unfinished stuff
 
 	SCULK(ConfigExperiments.enableSculk, new BlockSculk()),
